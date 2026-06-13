@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "417200080653",
+    "project_id": "studyassistant-ba46e",
+    "storage_bucket": "studyassistant-ba46e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417200080653:android:51c72a58f46567ed999244",
+        "android_client_info": {
+          "package_name": "com.example.studyassistant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCe40h7TL1XZTp-iwdd9-PeQ9HENhQZJLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
